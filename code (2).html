@@ -1,0 +1,29 @@
+   <!DOCTYPE html>
+   <html lang="en">
+   <head>
+       <meta charset="UTF-8">
+       <title>Buy Drawings</title>
+       <style>
+           .gallery { display: flex; flex-wrap: wrap; }
+           .drawing { margin: 10px; border: 1px solid #ccc; padding: 10px; }
+           button { background: blue; color: white; padding: 5px; }
+       </style>
+   </head>
+   <body>
+       <h1>Drawings for Sale</h1>
+       <div class="gallery">
+           <div class="drawing">
+               <img src="drawing1.jpg" alt="Drawing 1" width="200">
+               <p>Price: $10</p>
+               <button onclick="buy('Drawing 1', 10)">Buy Now</button>
+           </div>
+           <!-- Add more drawings here -->
+       </div>
+       <script>
+           function buy(name, price) {
+               alert(`Added ${name} to cart for $${price}. (Integrate real payment here.)`);
+           }
+       </script>
+   </body>
+   </html>
+   
